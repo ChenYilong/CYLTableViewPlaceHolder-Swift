@@ -5,7 +5,7 @@ made for Swift Package Manager (SwiftPM). It holds only `Package.swift`, the lib
 so adding it to a project downloads about one megabyte, not the 1.1 GB of the whole repository (its pull request refs and screenshots history stay behind). Do not edit it: every file is replaced when the mirror is
 synced (`scripts/sync-spm-mirror.sh` in the source repository). Issues and pull requests belong to the source repository.
 
-This copy: branch `feat/spm-mirror`, source commit `7be3feaeb5bad4b24dbacce70cb1f55ac4b15bf4`.
+This copy: branch `master`, source commit `7be3feaeb5bad4b24dbacce70cb1f55ac4b15bf4`.
 
 ```swift
 dependencies: [
